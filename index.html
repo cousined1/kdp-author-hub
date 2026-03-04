@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edward Brooks | Fantasy Author</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Crimson+Text:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 50%, #4a1942 100%);
+            font-family: 'Crimson Text', Georgia, serif;
+            color: #f0e6d3;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 0;
+            border-bottom: 2px solid rgba(240, 230, 211, 0.2);
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(45deg, #f0e6d3, #c9a86c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .series-section {
+            padding: 3rem 0;
+        }
+
+        .series-title {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #c9a86c;
+        }
+
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .book-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(240, 230, 211, 0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(201, 168, 108, 0.2);
+        }
+
+        .book-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: #f0e6d3;
+        }
+
+        .book-series {
+            font-size: 1.1rem;
+            color: #c9a86c;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .book-description {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #c9a86c, #f0e6d3);
+            color: #1a0a2e;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            font-family: 'Cinzel', serif;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(201, 168, 108, 0.4);
+        }
+
+        .quiz-section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(240, 230, 211, 0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .quiz-section h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #c9a86c;
+        }
+
+        .quiz-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+        }
+
+        .quiz-link {
+            display: inline-block;
+            padding: 0.6rem 1.5rem;
+            background: rgba(201, 168, 108, 0.2);
+            border: 1px solid rgba(201, 168, 108, 0.4);
+            border-radius: 20px;
+            color: #f0e6d3;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .quiz-link:hover {
+            background: rgba(201, 168, 108, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            margin-top: 3rem;
+            border-top: 2px solid rgba(240, 230, 211, 0.2);
+            opacity: 0.7;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: #c9a86c;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #f0e6d3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Edward Brooks</h1>
+            <p class="subtitle">Author of Epic Fantasy & Warrior Nuns</p>
+        </header>
+
+        <section class="series-section">
+            <h2 class="series-title">The Imani Series</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <h3 class="book-title">Imani: The Warrior Nun</h3>
+                    <p class="book-series">Book I of The Chronicles</p>
+                    <p class="book-description">
+                        A warrior nun battles darkness with faith and steel. In a world where divine power meets mortal courage, 
+                        Imani stands as the last defense against an ancient evil awakening.
+                    </p>
+                    <a href="https://www.amazon.com/author/edwardbrooks" class="btn" target="_blank">Get on Amazon</a>
+                </div>
+                <div class="book-card">
+                    <h3 class="book-title">Amara: The Enchantress</h3>
+                    <p class="book-series">Book II of The Chronicles</p>
+                    <p class="book-description">
+                        Magic has a price. Amara discovers her enchanting powers come with a destiny she never chose, 
+                        but a threat only she can stop.
+                    </p>
+                    <a href="https://www.amazon.com/author/edwardbrooks" class="btn" target="_blank">Get on Amazon</a>
+                </div>
+                <div class="book-card">
+                    <h3 class="book-title">Wendy: The Chosen Empress</h3>
+                    <p class="book-series">Book III of The Chronicles</p>
+                    <p class="book-description">
+                        From humble beginnings to imperial throne. Wendy's journey from orphan to empress 
+                        will reshape the fate of kingdoms.
+                    </p>
+                    <a href="https://www.amazon.com/author/edwardbrooks" class="btn" target="_blank">Get on Amazon</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="quiz-section">
+            <h2>✨ Discover Your Fantasy Archetype</h2>
+            <p>Which character from Edward's books matches your personality?</p>
+            <div class="quiz-links">
+                <a href="https://cousined1.github.io/fantasy-love-quiz/" class="quiz-link" target="_blank">💕 Fantasy Love Quiz</a>
+                <a href="https://cousined1.github.io/fantasy-name-generator/" class="quiz-link" target="_blank">⚔️ Fantasy Name Generator</a>
+                <a href="https://cousined1.github.io/love-language-quiz/" class="quiz-link" target="_blank">💬 Love Language Quiz</a>
+                <a href="https://cousined1.github.io/easter-egg-hunt/" class="quiz-link" target="_blank">🐰 Easter Egg Hunt</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Edward Brooks. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.amazon.com/author/edwardbrooks" target="_blank">Amazon Author Page</a>
+                <a href="https://cousined1.github.io/" target="_blank">Web Apps</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
